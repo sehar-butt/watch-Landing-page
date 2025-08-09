@@ -1,0 +1,103 @@
+
+        body {
+            font-family: 'Segoe UI', sans-serif;
+            background-color: #fff;
+        }
+
+        .hero {
+            background-color: #fff2ed;
+            padding: 80px 0 0;
+            position: relative;
+        }
+.navbar-nav .nav-link {
+  font-weight: 700; /* This makes it bold */
+}
+        .hero h1 {
+            font-size: 3rem;
+            font-weight: 700;
+            color: #1a1a1a;
+        }
+
+        .btn-primary {
+            background-color: #00bfff;
+            /* Sky Blue */
+            border: none;
+        }
+
+        .btn-primary:hover {
+            background-color: #009acd;
+            /* Darker sky blue on hover */
+        }
+
+        .features-icon {
+            background-color: #ffe7e0;
+            border-radius: 50%;
+            padding: 15px;
+            margin-bottom: 15px;
+            display: inline-block;
+        }
+
+        .features h5 {
+            font-weight: 600;
+        }
+
+        .product-img {
+            max-width: 100%;
+        }
+
+        .features {
+            padding: 60px 0;
+        }
+
+        .product-details {
+            padding: 60px 0;
+            background-color:#f5f5f5;
+        }
+
+        .product-box {
+            background-color: #fff;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 0 30px rgba(0, 0, 0, 0.05);
+        }
+
+        .product-box ul {
+            list-style: none;
+            padding-left: 0;
+        }
+
+        .product-box ul li {
+            position: relative;
+            padding-left: 28px;
+            margin-bottom: 12px;
+            color: #333;
+        }
+
+        .product-box ul li::before {
+            content: '';
+            position: absolute;
+            top: 8px;
+            left: 0;
+            width: 10px;
+            height: 10px;
+            background-color: #ff5e3a;
+            border-radius: 50%;
+        }
+
+        .nav-link.active {
+            color: #ff5e3a !important;
+            font-weight: 600;
+        }
+
+        /* Wave SVG at bottom of hero */
+        .wave-bottom {
+            position: relative;
+            margin-top: 60px;
+        }
+
+        .wave-bottom svg {
+            display: block;
+            width: 100%;
+        }
+        
+    
